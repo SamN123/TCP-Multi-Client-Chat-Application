@@ -19,16 +19,16 @@ TCP echo server in C using BSD sockets + `select()` for concurrency.
 
 ## Project Description
 
-This application implements a TCP-based client-server chat system. The server listens for incoming client connections and manages multiple clients at the same time using I/O multiplexing with `select()`.
+This application implements a TCP based client server chat system. The server listens for incoming client connections and manages multiple clients at the same time using I/O multiplexing with `select()`.
 
 Each client must authenticate using a username and password stored in a text file before being allowed to send messages. Once authenticated, clients can send messages to the server, which echoes the message back to the same client.
 
 The goal of this project is to demonstrate:
 
 * TCP socket programming
-* Multi-client handling without threads
+* Multi client handling without threads
 * Basic authentication using file parsing
-* Real-time message exchange
+* Real time message exchange
 
 ---
 
